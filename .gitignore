@@ -1,0 +1,14 @@
+# IDE
+.idea/
+
+# Середовище
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# API key
+.env
+
+# sorce_config.json
+!source_config.json
